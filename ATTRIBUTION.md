@@ -12,12 +12,12 @@ Simtabi LLC packages and redistributes the icons. It did not draw them and claim
 ## Simple Icons
 
 - **Project**: [Simple Icons](https://simpleicons.org/), source [github.com/simple-icons/simple-icons](https://github.com/simple-icons/simple-icons)
-- **Vendored version**: 16.36.0, from the npm package `simple-icons` (`upstream.current_version` in `resources/assets/svg/config.json`)
-- **Licence**: CC0-1.0, checked at 16.36.0; the file is also at [`resources/assets/svg/licenses/simple-icons/LICENSE.md`](resources/assets/svg/licenses/simple-icons/LICENSE.md), and its SHA-256 is recorded in `config.json` under `license.sha256`
+- **Vendored version**: 16.39.0, from the npm package `simple-icons` (`upstream.current_version` in `resources/assets/svg/config.json`)
+- **Licence**: CC0-1.0, checked at 16.39.0; the file is also at [`resources/assets/svg/licenses/simple-icons/LICENSE.md`](resources/assets/svg/licenses/simple-icons/LICENSE.md), and its SHA-256 is recorded in `config.json` under `license.sha256`
 
 CC0 places no condition on redistribution: no notice is required and none is owed. The text is reproduced so the dedication can be read where the files are. Trademark law is a separate matter, below.
 
-The upstream licence, verbatim from `LICENSE.md` in `simple-icons@16.36.0` (tag `16.36.0`):
+The upstream licence, verbatim from `LICENSE.md` in `simple-icons@16.39.0` (tag `16.39.0`):
 
 ```text
 # CC0 1.0 Universal

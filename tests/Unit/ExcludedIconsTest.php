@@ -8,8 +8,8 @@ declare(strict_types=1);
  * disclaimer says the repository licence does not cover those. They are left
  * out of this pack and listed in config.json `upstream.excluded`, so a refresh
  * that copies the whole upstream `icons/` directory brings one back and fails
- * here. Measured at 16.36.0: 224 icons carry licence data, 12 of them CC0-1.0,
- * so 212 are excluded and 3,255 of 3,467 ship.
+ * here. Measured at 16.39.0: 226 icons carry licence data, 12 of them CC0-1.0,
+ * so 214 are excluded and 3,262 of 3,476 ship.
  */
 function simple_icons_config(): array
 {
@@ -23,7 +23,7 @@ function simple_icons_config(): array
 it('lists every excluded icon with the licence that kept it out', function (): void {
     $excluded = simple_icons_config()['upstream']['excluded'] ?? [];
 
-    expect($excluded)->toHaveCount(212);
+    expect($excluded)->toHaveCount(214);
 
     foreach ($excluded as $row) {
         expect($row['slug'] ?? '')->not->toBe('')
