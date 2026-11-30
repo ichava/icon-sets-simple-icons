@@ -6,6 +6,7 @@ All notable changes to `ichava/icon-sets-simple-icons` follow [Keep a Changelog]
 
 ### Changed
 
+- Synced to simple-icons 16.39.0: 4 icons added and 4 changed, 3,262 shipped of 3,476. Two new upstream icons carry a non-CC0 licence (Browserslist, MIT; kitty, GPL-3.0-only); the sync already leaves them out, and they are now on the `excluded` list too (214), which `ExcludedIconsTest` counts. The description, `ATTRIBUTION.md`, the docs and the file floors say 16.39.0 and 3,262; they had stayed at 16.36.0 and 3,255 since the 16.37.0 sync.
 - The README no longer shows a Packagist version badge. Packagist has no `ichava/icon-sets-simple-icons`, so the badge rendered as "invalid" and claimed an install path that does not exist; a line under the badges says installs come from the GitHub tags.
 
 ## [0.1.0] - 2026-11-13

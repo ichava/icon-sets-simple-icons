@@ -17,5 +17,5 @@ use Simtabi\Laranail\Ichava\Testing\PackConformance;
 */
 
 it('ships only SVGs core sanitises to themselves', function (): void {
-    PackConformance::svgPolicyClean(dirname(__DIR__, 2) . '/resources/assets/svg/files', minFiles: 3255);
+    PackConformance::svgPolicyClean(dirname(__DIR__, 2) . '/resources/assets/svg/files', minFiles: 3262);
 });

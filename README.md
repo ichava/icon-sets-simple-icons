@@ -6,7 +6,7 @@
 
 No registry badge: `ichava/icon-sets-simple-icons` is not on Packagist, and installs come from the GitHub tags.
 
-> Simple Icons for the Ichava Laravel icon ecosystem: 3,258 SVGs, flat, vendored from `simple-icons` 16.37.0. Brand marks are their owners' trademarks.
+> Simple Icons for the Ichava Laravel icon ecosystem: 3,262 SVGs, flat, vendored from `simple-icons` 16.39.0. Brand marks are their owners' trademarks.
 
 Requires [`ichava/core`](https://github.com/ichava/core) `^0.1` on PHP `^8.4.1 || ^8.5` and Laravel `^13`.
 

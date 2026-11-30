@@ -2,7 +2,7 @@
 
 *Reference.* How this pack's icons are laid out and addressed.
 
-`ichava/icon-sets-simple-icons` ships **3,255 icons in one style**, flat under `resources/assets/svg/files/`. There is no
+`ichava/icon-sets-simple-icons` ships **3,262 icons in one style**, flat under `resources/assets/svg/files/`. There is no
 variant directory, so an icon's path is its name: `ichava/icon-sets-simple-icons::<name>`.
 
 Every icon is one brand glyph on a 24×24 grid, one colour, with a `<title>` naming the brand and `role="img"`. They are declared as the `brands` category in `config.json` for the browser's grouping; the files are not in a `brands/` folder, so the path is the brand's slug alone. Upstream publishes each brand's own colour in `data/simple-icons.json`; this pack ships the glyphs only, and they fill in the inherited colour.

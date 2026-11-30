@@ -4,7 +4,7 @@
 
 ## Upstream
 
-[Simple Icons](https://simpleicons.org/) is made by the Simple Icons collaborators. Source: [github.com/simple-icons/simple-icons](https://github.com/simple-icons/simple-icons). This pack vendors 16.36.0, from the npm package `simple-icons`; the version is recorded in `resources/assets/svg/config.json` under `upstream.current_version` and nowhere else.
+[Simple Icons](https://simpleicons.org/) is made by the Simple Icons collaborators. Source: [github.com/simple-icons/simple-icons](https://github.com/simple-icons/simple-icons). This pack vendors 16.39.0, from the npm package `simple-icons`; the version is recorded in `resources/assets/svg/config.json` under `upstream.current_version` and nowhere else.
 
 ## Licence
 
