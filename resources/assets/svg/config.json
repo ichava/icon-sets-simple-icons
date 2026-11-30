@@ -3,7 +3,7 @@
   "package": {
     "name": "ichava/icon-sets-simple-icons",
     "title": "Simple Icons",
-    "description": "3,255 single-colour brand glyphs from Simple Icons 16.36.0. Artwork CC0-1.0; the brands are their owners' trademarks. 212 icons whose upstream data names another licence are left out.",
+    "description": "3,262 single-colour brand glyphs from Simple Icons 16.39.0. Artwork CC0-1.0; the brands are their owners' trademarks. 212 icons whose upstream data names another licence are left out.",
     "keywords": [
       "icons",
       "svg",
@@ -1125,6 +1125,16 @@
         "slug": "zola",
         "title": "Zola",
         "licence": "CC-BY-SA-4.0"
+      },
+      {
+        "slug": "browserslist",
+        "title": "Browserslist",
+        "licence": "MIT"
+      },
+      {
+        "slug": "kitty",
+        "title": "kitty",
+        "licence": "GPL-3.0-only"
       }
     ]
   },
