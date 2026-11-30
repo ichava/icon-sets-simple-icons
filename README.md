@@ -1,9 +1,10 @@
 # ichava/icon-sets-simple-icons
 
-[![Packagist](https://img.shields.io/packagist/v/ichava/icon-sets-simple-icons)](https://packagist.org/packages/ichava/icon-sets-simple-icons)
 [![Tests](https://github.com/ichava/icon-sets-simple-icons/actions/workflows/tests.yml/badge.svg)](https://github.com/ichava/icon-sets-simple-icons/actions/workflows/tests.yml)
 [![Static analysis](https://github.com/ichava/icon-sets-simple-icons/actions/workflows/code-quality.yml/badge.svg)](https://github.com/ichava/icon-sets-simple-icons/actions/workflows/code-quality.yml)
 [![License MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+No registry badge: `ichava/icon-sets-simple-icons` is not on Packagist, and installs come from the GitHub tags.
 
 > Simple Icons for the Ichava Laravel icon ecosystem: 3,258 SVGs, flat, vendored from `simple-icons` 16.37.0. Brand marks are their owners' trademarks.
 
