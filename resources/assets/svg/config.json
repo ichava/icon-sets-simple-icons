@@ -14,7 +14,7 @@
       "ichava"
     ],
     "version": "0.1.0",
-    "upstream_version": "16.37.0",
+    "upstream_version": "16.39.0",
     "type": "single",
     "kind": "icon",
     "license": "CC0-1.0"
@@ -52,7 +52,7 @@
       "package": "simple-icons",
       "source_path": "icons"
     },
-    "current_version": "16.37.0",
+    "current_version": "16.39.0",
     "version_check_url": "https://registry.npmjs.org/simple-icons/latest",
     "license": "CC0-1.0",
     "cdn": {
@@ -1133,7 +1133,7 @@
     "file": "resources/assets/svg/licenses/simple-icons/LICENSE.md",
     "upstream_path": "LICENSE.md",
     "sha256": "9046848b63a5c92bff14e4accca80bd987e0623b74adf9226ce5198d312b79d5",
-    "checked_at": "2026-11-04",
-    "checked_version": "16.37.0"
+    "checked_at": "2026-11-30",
+    "checked_version": "16.39.0"
   }
 }
